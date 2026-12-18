@@ -9,14 +9,17 @@
 body {
     font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     background-image: url(bluebg1.jpg);
-    margin: 50px;
+    margin: 0px;
     text-align: center;
-    cursor: cell;
+    cursor: url(https://img.icons8.com/?size=50&id=hZUK6xKuXMwt&format=png&color=000000) 16 16, auto;
 }
 
 h1 {
-    background-color: var(--slateGrey);
-    color: var(--honeydew);
+    background-image: url(bgfrenchfeathers.gif);
+    color: var(--vintageGrape);
+    padding: 40px;
+    font-size: 70px;
+    transform: scale(1.1);
 }
 
 img {
@@ -28,4 +31,9 @@ img {
 
 h2, h3, p, li {
     color: var(--vintageGrape);
+    margin: 10px
+}
+
+#hoverable:hover {
+    transform: scale(1.1);
 }
