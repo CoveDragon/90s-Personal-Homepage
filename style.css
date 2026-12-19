@@ -29,11 +29,21 @@ img {
     box-shadow: 4px 4px 0px var(--slateGrey);
 }
 
-h2, h3, p, li {
+h2, h3, p, li, table {
     color: var(--vintageGrape);
     margin: 10px
 }
 
 #hoverable:hover {
     transform: scale(1.1);
+}
+ul, ol, li {
+    margin: 25px;
+    text-align: left;
+    margin-left: 325px
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
 }
