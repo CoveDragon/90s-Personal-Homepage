@@ -20,6 +20,7 @@ h1 {
     padding: 40px;
     font-size: 70px;
     transform: scale(1.1);
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
 
 img {
@@ -46,4 +47,22 @@ ul, ol, li {
 th, td {
   padding: 10px;
   text-align: left;
+  border: 2px solid var(--vintageGrape);
+  background-color: honeydew;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0; /* Stretches to all four edges of the viewport */
+  border-left: 125px solid #333333;
+  border-right: 125px solid #333333;
+  border-image: url("marble2.png") 30 round;
+  pointer-events: none; /* Lets users click through the border overlay */
+  z-index: 9999;
+}
+
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
 }
